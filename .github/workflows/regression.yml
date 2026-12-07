@@ -1,0 +1,35 @@
+name: Regression baseline
+on:
+  pull_request:
+  push:
+    branches: [main, feature/ci-regression-baseline]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  node-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax checks
+        run: find backend frontend tests -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Execute all Node regression scripts
+        shell: bash
+        run: |
+          set -uo pipefail
+          failed=0
+          for script in tests/*.js; do
+            echo "::group::$script"
+            if timeout 60s node "$script"; then
+              echo "PASS $script"
+            else
+              echo "FAIL $script"
+              failed=1
+            fi
+            echo "::endgroup::"
+          done
+          exit "$failed"
