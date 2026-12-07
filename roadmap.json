@@ -1,0 +1,1568 @@
+[
+  {
+    "name": "engine",
+    "weight": 100,
+    "items": [
+      {
+        "name": "deck",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "shuffle",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "integer chips",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "game state",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "betting",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "minimum raise",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "all-in reopening",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "action order",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "dealer rotation",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "hand evaluator",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "street progression",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "side pots",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "odd chips",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "showdown",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "house rules",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "validation",
+    "weight": 100,
+    "items": [
+      {
+        "name": "exhaustive cards",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "betting regression",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "randomised hands",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "chip conservation",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "adversarial tests",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "learning tests",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "wallet tests",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "ruleset conformance",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "browser regression",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "examination integrity",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "storage persistence",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "cross-browser",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "physical devices",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "adversarial production regression (500 hands)",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "Chromium: 20 hands and 1152 horizontal overflow checks",
+        "weight": 100,
+        "status": "✓"
+      }
+    ]
+  },
+  {
+    "name": "frontend",
+    "weight": 95,
+    "items": [
+      {
+        "name": "homepage",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "free demo",
+        "weight": 95,
+        "status": " "
+      },
+      {
+        "name": "pricing",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "public roadmap",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "dashboard",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "learn",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "play",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "review",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "community",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "manual",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "settings",
+        "weight": 95,
+        "status": " "
+      },
+      {
+        "name": "linear layout",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "villain row",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "hero position",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "dealer D",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "villain spr",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "slider",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "numeric entry",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "presets",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "legal actions",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "history",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "coach",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "navigation",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "version",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "responsive layout",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "accessibility",
+        "weight": 95,
+        "status": " "
+      },
+      {
+        "name": "application integration",
+        "weight": 95,
+        "status": "~"
+      }
+    ]
+  },
+  {
+    "name": "design system",
+    "weight": 90,
+    "items": [
+      {
+        "name": "lowercase brand",
+        "weight": 90,
+        "status": "✓"
+      },
+      {
+        "name": "domain",
+        "weight": 90,
+        "status": " "
+      },
+      {
+        "name": "palette",
+        "weight": 90,
+        "status": "✓"
+      },
+      {
+        "name": "typography",
+        "weight": 90,
+        "status": "✓"
+      },
+      {
+        "name": "buttons",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "cards",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "sliders",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "shared CSS",
+        "weight": 90,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "opponents",
+    "weight": 90,
+    "items": [
+      {
+        "name": "interface",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "nit",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "calling station",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "TAG",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "LAG",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "maniac",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "pbs bends",
+        "weight": 90,
+        "status": " "
+      },
+      {
+        "name": "board awareness",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "position awareness",
+        "weight": 90,
+        "status": " "
+      },
+      {
+        "name": "hand strength",
+        "weight": 90,
+        "status": " "
+      },
+      {
+        "name": "calibration",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "session statistics",
+        "weight": 90,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "learning",
+    "weight": 90,
+    "items": [
+      {
+        "name": "pbs opening ranges",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "pairs",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "aces",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "face cards",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "neighbours",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "bends board",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "equity and draws",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "nuts and range",
+        "weight": 90,
+        "status": " "
+      },
+      {
+        "name": "dynamics",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "sizing and stacks",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "coach",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "guided mode",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "examination",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "deferred feedback",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "error log",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "adaptive recall",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "mastery",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "spaced repetition",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "question bank",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "analytics",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "export",
+        "weight": 90,
+        "status": "~"
+      }
+    ]
+  },
+  {
+    "name": "virtual economy",
+    "weight": 85,
+    "items": [
+      {
+        "name": "wallet",
+        "weight": 85,
+        "status": "~"
+      },
+      {
+        "name": "faucet 20min",
+        "weight": 85,
+        "status": "~"
+      },
+      {
+        "name": "restore 100 BB",
+        "weight": 85,
+        "status": "~"
+      },
+      {
+        "name": "cooldown",
+        "weight": 85,
+        "status": "~"
+      },
+      {
+        "name": "solo practice",
+        "weight": 85,
+        "status": "~"
+      },
+      {
+        "name": "replenishment",
+        "weight": 85,
+        "status": "~"
+      },
+      {
+        "name": "server wallet",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "table accounting",
+        "weight": 85,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "multiplayer",
+    "weight": 85,
+    "items": [
+      {
+        "name": "server",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "secure randomisation",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "websocket",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "table manager",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "human priority",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "bot replacement",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "bot disclosure",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "anonymous identities",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "hidden cards",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "reconnection",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "human only",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "private tables",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "coaching restrictions",
+        "weight": 85,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "accounts and privacy",
+    "weight": 85,
+    "items": [
+      {
+        "name": "authentication",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "UUID",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "identity separation",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "sessions",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "local storage",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "access controls",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "minimisation",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "export",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "deletion",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "retention",
+        "weight": 85,
+        "status": " "
+      },
+      {
+        "name": "diagnostics",
+        "weight": 85,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "community",
+    "weight": 70,
+    "items": [
+      {
+        "name": "structured topics",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "positive",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "neutral",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "negative",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "reason codes",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "private votes",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "aggregates",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "duplicate prevention",
+        "weight": 70,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "membership",
+    "weight": 75,
+    "items": [
+      {
+        "name": "monthly 99p",
+        "weight": 75,
+        "status": " "
+      },
+      {
+        "name": "free month",
+        "weight": 75,
+        "status": " "
+      },
+      {
+        "name": "payments",
+        "weight": 75,
+        "status": " "
+      },
+      {
+        "name": "entitlement",
+        "weight": 75,
+        "status": " "
+      },
+      {
+        "name": "cancellation",
+        "weight": 75,
+        "status": " "
+      },
+      {
+        "name": "Apple billing",
+        "weight": 75,
+        "status": " "
+      },
+      {
+        "name": "Google billing",
+        "weight": 75,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "compliance",
+    "weight": 100,
+    "items": [
+      {
+        "name": "gambling scope",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "GDPR",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "consumer protection",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "age assurance",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "online safety",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "security",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "privacy notice",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "terms",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "trademark",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "store policy",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "distribution",
+    "weight": 70,
+    "items": [
+      {
+        "name": "domain",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "hosting",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "PWA",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "offline",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "alpha",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "closed beta",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "public beta",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "Apple",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "Google",
+        "weight": 70,
+        "status": " "
+      },
+      {
+        "name": "v1.0",
+        "weight": 70,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "organic marketing",
+    "weight": 60,
+    "items": [
+      {
+        "name": "free manual",
+        "weight": 60,
+        "status": "✓"
+      },
+      {
+        "name": "search content",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "Reddit",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "store optimisation",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "updates",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "YouTube",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "Instagram",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "TikTok",
+        "weight": 60,
+        "status": " "
+      },
+      {
+        "name": "Facebook",
+        "weight": 60,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "documentation",
+    "weight": 80,
+    "items": [
+      {
+        "name": "manual",
+        "weight": 80,
+        "status": "✓"
+      },
+      {
+        "name": "glossary",
+        "weight": 80,
+        "status": "✓"
+      },
+      {
+        "name": "matrix",
+        "weight": 80,
+        "status": "✓"
+      },
+      {
+        "name": "disclaimer",
+        "weight": 80,
+        "status": "✓"
+      },
+      {
+        "name": "user guide",
+        "weight": 80,
+        "status": " "
+      },
+      {
+        "name": "developer guide",
+        "weight": 80,
+        "status": " "
+      },
+      {
+        "name": "testing docs",
+        "weight": 80,
+        "status": "~"
+      }
+    ]
+  },
+  {
+    "name": "architecture",
+    "weight": 95,
+    "items": [
+      {
+        "name": "modular source",
+        "weight": 95,
+        "status": "✓"
+      },
+      {
+        "name": "offline build",
+        "weight": 95,
+        "status": "✓"
+      },
+      {
+        "name": "isolated module interfaces",
+        "weight": 90,
+        "status": "~"
+      },
+      {
+        "name": "production engine tests",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "generated roadmap",
+        "weight": 90,
+        "status": "✓"
+      }
+    ]
+  },
+  {
+    "name": "security",
+    "weight": 100,
+    "items": [
+      {
+        "name": "threat model",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "secure randomness",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "authoritative engine",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "hidden card isolation",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "action validation",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "replay protection",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "session authentication",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "wallet integrity",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "administrator mfa",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "dependency audit",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "content security policy",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "rate limiting",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "anti collusion",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "backup and recovery",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "subscription verification",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "incident response",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "penetration testing",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "security release gate",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "malformed action rejection regression",
+        "weight": 100,
+        "status": "✓"
+      }
+    ]
+  },
+  {
+    "name": "multiplayer authority prototype",
+    "weight": 100,
+    "items": [
+      {
+        "name": "server-side table interface",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "seat token authorization",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "revision replay rejection",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "network transport",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "session lifecycle",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "network transport",
+    "weight": 100,
+    "items": [
+      {
+        "name": "http transport",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "bearer authorization",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "message size limits",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "rate limits",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "network regression",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "websocket transport",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "session expiry",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "tls deployment",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "session lifecycle",
+    "weight": 100,
+    "items": [
+      {
+        "name": "individual issuance",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "expiration",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "revocation",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "credential rotation",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "network reconnection",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "persistent sessions",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "account authentication",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "table management",
+    "weight": 100,
+    "items": [
+      {
+        "name": "independent tables",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "cross-table credentials",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "between-hand seating",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "disclosed bots",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "network integration",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "disconnect timeout",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "wallet settlement",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "managed network",
+    "weight": 100,
+    "items": [
+      {
+        "name": "table discovery",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "network joining",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "credential rotation",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "disconnect timeout",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "managed network tests",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "wallet settlement",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "tls",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "browser integration",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "v0.45 interface and wallet",
+    "weight": 100,
+    "items": [
+      {
+        "name": "fp-ics-03-bmfi solo layout",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "in-memory wallet ledger",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "table settlement integration",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "wallet integration and alignment",
+    "weight": 100,
+    "items": [
+      {
+        "name": "trusted wallet seat reservation and settlement",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "central-axis header and footer",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "persistent wallet and authenticated network integration",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "appearance integration",
+    "weight": 95,
+    "items": [
+      {
+        "name": "configurable game axis",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "dark cards",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "local preferences",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "neutral outline controls",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "profile colours",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "16px preset gap",
+        "weight": 95,
+        "status": "~"
+      }
+    ]
+  },
+  {
+    "name": "economy accounting",
+    "weight": 100,
+    "items": [
+      {
+        "name": "issuance and removal counters",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "conservation audit",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "atomic settlement",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "persistent ledger",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "browser regression",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "durable journal foundation",
+    "weight": 100,
+    "items": [
+      {
+        "name": "single writer journal and replay validation",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "automatic wallet and table transaction integration",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "live reservation recovery",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "QT7 engine-connected beta scenario",
+        "weight": 100,
+        "status": " "
+      },
+      {
+        "name": "journaled manager audit and fail closed tests",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "interrupted transaction classification and audit validation",
+        "weight": 100,
+        "status": "✓"
+      }
+    ]
+  },
+  {
+    "name": "QT7 solo beta",
+    "weight": 100,
+    "items": [
+      {
+        "name": "conditioned deck and preflop engine",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "browser scenario regression",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "configurable holdings and spr",
+        "weight": 95,
+        "status": " "
+      },
+      {
+        "name": "scenario-specific bends assessment",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "QT7 configuration",
+    "weight": 100,
+    "items": [
+      {
+        "name": "holdings, stack presets and position",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "scenario-specific bends assessment",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "dynamic assessment",
+    "weight": 100,
+    "items": [
+      {
+        "name": "exact hand classification",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "blocker-aware relative rank",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "draw completion counts",
+        "weight": 100,
+        "status": "✓"
+      },
+      {
+        "name": "browser and interactive quiz validation",
+        "weight": 100,
+        "status": " "
+      }
+    ]
+  },
+  {
+    "name": "QT7 examination",
+    "weight": 100,
+    "items": [
+      {
+        "name": "street classification",
+        "weight": 100,
+        "status": "~"
+      },
+      {
+        "name": "local error log",
+        "weight": 95,
+        "status": "~"
+      },
+      {
+        "name": "adaptive scheduling",
+        "weight": 95,
+        "status": " "
+      }
+    ]
+  }
+]

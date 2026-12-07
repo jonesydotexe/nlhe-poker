@@ -1,0 +1,4 @@
+'use strict';
+const assert=require('node:assert/strict');const {create_table}=require('../backend/multiplayer/table.js');
+for(let i=0;i<50;i++){const t=create_table(),k=t.tokens;assert.equal(new Set(k).size,6);assert.throws(()=>t.start(k[1],0));let v=t.start(k[0],0);assert.throws(()=>t.view('bad'));let count=0;while(!v.done){const actor=v.actor,rev=v.revision;const views=k.map(t.view);assert.equal(new Set(views.flatMap(x=>x.hole)).size,12);assert(views.every(x=>x.seat===actor||x.legal===null));assert.throws(()=>t.action(k[(actor+1)%6],{revision:rev,type:'call'}));assert.throws(()=>t.action(k[actor],{revision:rev-1,type:'call'}));assert.throws(()=>t.action(k[actor],{revision:rev,type:'raise',target:NaN}));v=t.action(k[actor],{revision:rev,type:'call'});assert.throws(()=>t.action(k[actor],{revision:rev,type:'call'}));assert(++count<100);}assert.equal(v.stacks.reduce((a,b)=>a+b),60000);}
+console.log('50 multiplayer authority hands passed');

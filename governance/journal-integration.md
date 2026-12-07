@@ -1,0 +1,2 @@
+# journal integration
+opt-in wrapper for a ledger-backed manager. intent precedes mutation; commit follows a balanced audit. uncertain outcomes or storage errors block subsequent operations. no secrets or action payloads recorded. existing journals cannot be reopened for live operation until recovery is implemented. this is an audit trail, not a replayable transaction log. not wired to public http endpoints. single writer only; invalid requests may halt the wrapper, so do not expose it publicly.

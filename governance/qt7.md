@@ -1,0 +1,2 @@
+# QT7 solo training
+Conditioned deck, explicitly disclosed; QT7 ranks reserved before random dealing. Three suit textures. Normal betting and settlement from preflop; early folds may end the hand before flop. Future cards remain hidden in the UI, not secret from the local browser. Random mode remains available. No multiplayer use. Tests: 300 call-through hands, 18 JavaScript suites, Chromium smoke test. Configurable holdings, SPR and dedicated BENDS assessment pending.

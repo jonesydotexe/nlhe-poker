@@ -1,0 +1,2 @@
+# v0.51 journal foundation
+Single-writer append-only journal with sequential records, hash chaining, fsync and duplicate transaction IDs. A malformed or incomplete record fails closed. Hashes detect accidental changes, not malicious rewriting. No automatic ledger integration, concurrent writer protection, directory fsync, or live-table recovery yet. Use a pre-existing private directory; do not deploy publicly. QT7 beta scenario integration remains pending.

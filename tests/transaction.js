@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const {create_wallet_ledger}=require('../backend/multiplayer/wallet-ledger');
+const {create_table_manager}=require('../backend/multiplayer/table-manager');
+const ledger=create_wallet_ledger();const m=create_table_manager({ledger});const id=m.create();
+const original=ledger.record;const before=m.audit();
+ledger.record=()=>{throw Error('injected accounting failure')};
+assert.throws(()=>m.join(id,'alice'),/injected/);assert.deepEqual(m.audit(),before);assert.equal(m.list()[0].humans,0);
+ledger.record=original;const p=m.join(id,'alice');const joined=m.audit();
+ledger.record=()=>{throw Error('injected accounting failure')};
+assert.throws(()=>m.leave(id,p.token),/injected/);assert.deepEqual(m.audit(),joined);assert.equal(m.list()[0].humans,1);assert.notEqual(ledger.view('alice').active,null);
+ledger.record=original;m.leave(id,p.token);assert.equal(m.audit().balanced,true);assert.equal(ledger.view('alice').active,null);
+console.log('transaction rollback: join and leave fault injection passed');

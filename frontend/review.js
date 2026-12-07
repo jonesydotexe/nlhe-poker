@@ -1,0 +1,14 @@
+'use strict';
+const log_key='pbs-learning-v019';let records=[],storage_ok=true;
+try{const saved=JSON.parse(localStorage.getItem(log_key)||'[]');if(Array.isArray(saved))records=saved.filter(x=>x&&typeof x.feedback==='string').slice(-200)}catch(e){storage_ok=false}
+function save_review(){try{localStorage.setItem(log_key,JSON.stringify(records))}catch(e){storage_ok=false}render_review()}
+function render_review(){const n=records.filter(x=>x.result==='PBS mismatch').length;$('review').textContent=`${records.length} recorded decisions · ${n} pbs deviations\n${storage_ok?'Local storage available':'Session only: storage unavailable'}\n`+records.slice(-8).reverse().map(x=>x.feedback.replace(/\b(PBS|BENDS|PPR|SPR)\b/g,m=>m.toLowerCase())).join('\n\n')}
+
+function assess(h,p,street,unopened,action,call,pot,board){let result='Review only',feedback='';let qualifies=pbs_qualifies(h,p);if(street===0&&unopened&&qualifies!==null){result=(action===(qualifies?'raise':'fold'))?'PBS match':'PBS mismatch';feedback=result+': PBS reference '+(qualifies?'open raise':'fold')+'. This is mnemonic adherence, not solver accuracy.'}else{feedback=street===0?'Facing prior action or in blinds: PBS opening score not applicable.':board_feedback(h,board)+" "+assessment.feedback(h,board);if(call)feedback+=' Immediate call threshold: '+(100*call/(pot+call)).toFixed(1)+'%. No winning equity estimate; action not graded.'}return {result,feedback:p+' · '+['Preflop','Flop','Turn','River'][street]+' · '+action+' — '+feedback}}
+let deferred=[];
+function capture_action(t){let l=g.legal(),unopened=g.street===0&&g.history.slice(1).every(x=>x.endsWith(' fold'));let rec=assess(g.cards.holes[0],g.position(0),g.street,unopened,t,l.call,g.pot(),g.board());if(rec.result==='PBS mismatch')rec.skill=opening_skill(g.cards.holes[0]);return rec}
+function publish(rec){if(rec.skill){mastery=learning.flag_deviation(mastery,rec.skill,Date.now());save_mastery();next_drill()}records.push(rec);records=records.slice(-200);save_review();$('chat').textContent+='Coach: '+rec.feedback.replace(/\b(PBS|BENDS|PPR|SPR)\b/g,m=>m.toLowerCase())+'\n'}
+function flush_feedback(){if(g.done){for(let rec of deferred)publish(rec);deferred=[];}}
+function sync_exam(){let locked=launched&&$('exam').checked&&!g.done;$('exam').disabled=!g.done;for(let id of ['review','mastery','drill_question','drill_options','drill_feedback','drill_next','drill_reset','export_review','clear_review'])$(id).hidden=locked;}
+$('clear_review').onclick=()=>{records=[];save_review()};$('export_review').onclick=()=>{let url=URL.createObjectURL(new Blob([JSON.stringify(records,null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='pbs-learning-log.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};render_review();
+
