@@ -8,4 +8,7 @@ with sync_playwright() as w:
   p.set_viewport_size({'width':width,'height':height})
   for tab in ['home','play','learn','review','community','manual','methodology','roadmap','changelog']:
    p.locator(f'nav [data-page="{tab}"]').click(timeout=3000); rows.append([width,height,tab,p.evaluate('document.documentElement.scrollWidth-innerWidth')]);
- assert all(row[-1]==0 for row in rows);assert not errors;print(json.dumps({'rows':rows,'errors':errors}));b.close()
+ print(json.dumps({'rows':rows,'errors':errors}),flush=True)
+ assert all(row[-1]==0 for row in rows), [row for row in rows if row[-1]!=0]
+ assert not errors,errors
+ b.close()
