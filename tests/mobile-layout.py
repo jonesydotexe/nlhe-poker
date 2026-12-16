@@ -8,4 +8,18 @@ with sync_playwright() as w:
   p.set_viewport_size({'width':width,'height':height})
   for tab in ['home','play','learn','review','community','manual','methodology','roadmap','changelog']:
    p.locator(f'nav [data-page="{tab}"]').click(timeout=3000); rows.append([width,height,tab,p.evaluate('document.documentElement.scrollWidth-innerWidth')]);
- assert all(row[-1]==0 for row in rows);assert not errors;print(json.dumps({'rows':rows,'errors':errors}));b.close()
+ print(json.dumps({'rows':rows,'errors':errors}),flush=True)
+ assert all(row[-1]==0 for row in rows), [row for row in rows if row[-1]!=0]
+ for width,height in [(375,812),(1440,900),(1080,1920)]:
+  p.set_viewport_size({'width':width,'height':height})
+  p.locator('nav [data-page="manual"]').click()
+  for fragment in ['manual-flop','manual-term-equity']:
+   link=p.locator(f'#manual a[href="#{fragment}"]').first
+   link.click()
+   p.wait_for_function("(id)=>{const t=document.getElementById(id);const e=t.matches('article')?(t.querySelector('h2,h3,h4')||t):t;const r=e.getBoundingClientRect();const max=document.documentElement.scrollHeight-innerHeight;const expected=Math.max(0,Math.min(max,scrollY+r.top+r.height/2-innerHeight/2));return Math.abs(scrollY-expected)<=2}",arg=fragment,timeout=5000)
+   assert p.evaluate('location.hash')=='#'+fragment
+   p.evaluate('window.scrollTo(0,0)')
+   link.click()
+   p.wait_for_function("(id)=>{const t=document.getElementById(id);const e=t.matches('article')?(t.querySelector('h2,h3,h4')||t):t;const r=e.getBoundingClientRect();return Math.abs(scrollY-Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,scrollY+r.top+r.height/2-innerHeight/2)))<=2}",arg=fragment,timeout=5000)
+ assert not errors,errors
+ b.close()

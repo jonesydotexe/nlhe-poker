@@ -11,8 +11,9 @@ with sync_playwright() as w:
     assert page.locator('#street').inner_text()=='preflop'
     for hand in range(20):
         for _ in range(40):
+            page.wait_for_function("g.done || (g.actor===0 && !document.getElementById('call').disabled)",timeout=10000)
             if page.evaluate('g.done'): break
-            page.locator('#call').click()
+            page.locator('#call').click(timeout=5000)
         assert page.evaluate('g.done && g.stacks.reduce((a,b)=>a+b,0)===60000')
         assert page.locator('#result').is_visible()
         assert page.evaluate('g.awards.every((a,i)=>!a || document.querySelector(i===0?"#hero.winner":`#seats .seat:nth-child(${i}).winner`))')
